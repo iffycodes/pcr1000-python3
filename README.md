@@ -72,13 +72,3 @@ GNU General Public License (GPL)
 
 **IMPORTANT: NO WARRANTY AT ALL. USE AT YOUR OWN RISK.**
 
-## Python 3 Migration Details
-
-This version has been updated from Python 2 to Python 3 with following changes:
-
-- Updated Tkinter imports for Python 3
-- Fixed pyserial API changes (isOpen→is_open, etc.)
-- Changed division operator (/) to floor division (//) for integer operations
-- Fixed string and dictionary method usage
-- Added USB-to-serial adapter compatibility for Linux
-- Modernized syntax and type handling
